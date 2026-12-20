@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Кавова крамниця: затишне кафе зі свіжообсмаженою кавою, десертами та онлайн-замовленням.">
+    <title>Кавова крамниця</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="logo" href="#top">☕ Кавова крамниця</a>
+        <button class="nav-toggle" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Головна навігація">
+            <a href="#about">Про нас</a>
+            <a href="#menu">Меню</a>
+            <a href="#order">Замовити</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+    </div>
+</header>
+
+<main id="top">
+    <section class="hero">
+        <div class="container">
+            <h1>Кава, яка починає ранок</h1>
+            <p>Свіжообсмажені зерна, домашні десерти та тепла атмосфера в центрі міста.</p>
+            <a class="btn" href="#order">Замовити онлайн</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container about">
+            <div>
+                <h2>Про нас</h2>
+                <p>«Кавова крамниця» — невеличке кафе, де кожну чашку готують із свіжообсмажених зерен. Ми працюємо з перевіреними постачальниками й щодня печемо круасани та чізкейки.</p>
+                <p>Заходьте поснідати, попрацювати за ноутбуком або забрати каву з собою.</p>
+            </div>
+            <ul class="facts">
+                <li><strong>7 років</strong> на ринку</li>
+                <li><strong>12 сортів</strong> кави</li>
+                <li><strong>100%</strong> свіжа випічка</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="menu" class="section section-alt">
+        <div class="container">
+            <h2>Меню</h2>
+            <div class="menu-grid">
+                <article class="card">
+                    <img src="images/espresso.svg" alt="Еспресо" width="200" height="200">
+                    <h3>Еспресо</h3>
+                    <p>Класична насичена кава, 30 мл.</p>
+                    <span class="price">45 грн</span>
+                </article>
+                <article class="card">
+                    <img src="images/americano.svg" alt="Американо" width="200" height="200">
+                    <h3>Американо</h3>
+                    <p>Еспресо з гарячою водою, 200 мл.</p>
+                    <span class="price">55 грн</span>
+                </article>
+                <article class="card">
+                    <img src="images/cappuccino.svg" alt="Капучино" width="200" height="200">
+                    <h3>Капучино</h3>
+                    <p>Еспресо, молоко та густа пінка.</p>
+                    <span class="price">70 грн</span>
+                </article>
+                <article class="card">
+                    <img src="images/latte.svg" alt="Лате" width="200" height="200">
+                    <h3>Лате</h3>
+                    <p>М'яка кава з великою кількістю молока.</p>
+                    <span class="price">75 грн</span>
+                </article>
+                <article class="card">
+                    <img src="images/raf.svg" alt="Раф" width="200" height="200">
+                    <h3>Раф</h3>
+                    <p>Кава з вершками та ванільним цукром.</p>
+                    <span class="price">90 грн</span>
+                </article>
+                <article class="card">
+                    <img src="images/cocoa.svg" alt="Какао" width="200" height="200">
+                    <h3>Какао</h3>
+                    <p>Гаряче какао з маршмелоу.</p>
+                    <span class="price">65 грн</span>
+                </article>
+                <article class="card">
+                    <img src="images/croissant.svg" alt="Круасан" width="200" height="200">
+                    <h3>Круасан</h3>
+                    <p>Свіжий масляний круасан.</p>
+                    <span class="price">60 грн</span>
+                </article>
+                <article class="card">
+                    <img src="images/cheesecake.svg" alt="Чізкейк" width="200" height="200">
+                    <h3>Чізкейк</h3>
+                    <p>Ніжний чізкейк із ягідним соусом.</p>
+                    <span class="price">95 грн</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="section">
+        <div class="container narrow">
+            <h2>Замовити онлайн</h2>
+            <form id="order-form" novalidate>
+                <label for="item">Позиція меню</label>
+                <select id="item" name="item" required>
+                    <option value="">Оберіть позицію…</option>
+                    <option>Еспресо — 45 грн</option>
+                    <option>Американо — 55 грн</option>
+                    <option>Капучино — 70 грн</option>
+                    <option>Лате — 75 грн</option>
+                    <option>Раф — 90 грн</option>
+                    <option>Какао — 65 грн</option>
+                    <option>Круасан — 60 грн</option>
+                    <option>Чізкейк — 95 грн</option>
+                </select>
+
+                <label for="name">Ім'я</label>
+                <input type="text" id="name" name="name" placeholder="Ваше ім'я" required minlength="2" autocomplete="name">
+
+                <label for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone" placeholder="+380 XX XXX XX XX" required pattern="[+0-9 \(\)\-]{10,18}" autocomplete="tel">
+
+                <button type="submit" class="btn">Відправити замовлення</button>
+                <p id="form-msg" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <section id="contacts" class="section section-alt">
+        <div class="container contacts">
+            <div>
+                <h2>Контакти</h2>
+                <p>📍 м. Харків, вул. Сумська, 25</p>
+                <p>📞 <a href="tel:+380501234567">+38 050 123 45 67</a></p>
+                <p>✉️ <a href="mailto:hello@kavova-kramnytsia.ua">hello@kavova-kramnytsia.ua</a></p>
+            </div>
+            <div>
+                <h3>Графік роботи</h3>
+                <table class="hours">
+                    <tr><td>Пн–Пт</td><td>08:00 – 21:00</td></tr>
+                    <tr><td>Субота</td><td>09:00 – 22:00</td></tr>
+                    <tr><td>Неділя</td><td>09:00 – 20:00</td></tr>
+                </table>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy; 2026 Кавова крамниця. Усі права захищено.</p>
+    </div>
+</footer>
+
+<script>
+    // Мобільне меню
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open);
+    });
+    nav.addEventListener('click', e => { if (e.target.tagName === 'A') { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); } });
+
+    // Форма замовлення: перевірка та підтвердження (без сервера)
+    const form = document.getElementById('order-form');
+    const msg = document.getElementById('form-msg');
+    form.addEventListener('submit', e => {
+        e.preventDefault();
+        msg.className = '';
+        if (!form.checkValidity()) {
+            msg.textContent = 'Будь ласка, оберіть позицію та правильно заповніть ім\'я й телефон.';
+            msg.className = 'error';
+            form.reportValidity();
+            return;
+        }
+        const order = { item: form.item.value, name: form.name.value.trim(), phone: form.phone.value.trim(), time: new Date().toISOString() };
+        try {
+            const list = JSON.parse(localStorage.getItem('orders') || '[]');
+            list.push(order);
+            localStorage.setItem('orders', JSON.stringify(list));
+        } catch (err) { /* сховище недоступне, не критично */ }
+        msg.textContent = 'Дякуємо, ' + order.name + '! Замовлення «' + order.item + '» прийнято. Ми зателефонуємо вам.';
+        msg.className = 'success';
+        form.reset();
+    });
+</script>
+</body>
+</html>
